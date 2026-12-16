@@ -1,1 +1,0 @@
-https://orarendzskb.netlify.app
