@@ -6,7 +6,9 @@ export function renderRules(data){
     for (const key in data) {
         html += `
         <label>
-            <input type="radio" name="rules" value="${key}" ${index === 0 ? "checked" : ""}>
+            <input type="radio" name="rules" value="${key}" ${index === 0 ? "checked" : ""}
+            onchange="handleUpdate()"
+            >
             ${data[key].title}
         </label>
         `;
